@@ -9,7 +9,9 @@ To run an experiment, you will need:
 
 ## .exp file format
 movement = mouse | rigidbody
+
 camera = wide | topdown
+
 catalog = Path to catalog file. Relative to Data/ folder, e.g. Catalogs/test.cat
 
 # To build into an EXE
