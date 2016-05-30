@@ -30,7 +30,11 @@
 OptiTrack rigidbodies can be tracked via a Unity3D script called MotiveDirect. It requires Motive to be running and broadcasting via a specific port and IP. The MotiveDirect script is attached to the 'OptiTrack' object in the scene graph, and the settings there must exactly match those in Motive's 'Data Streaming' window. To receive data from OptiTrack, Motive must be running, but it does not have to be on the same machine as the experiment/Unity3D.
 
 Steps to add a rigidbody to be tracked in Unity3D:
+
 1. [Motive] Create/Open an existing Motive calibration for the room.
+
 2. [Motive] Add a new Rigidbody (View -> Create -> etc). Call it f.ex 'Rigidbody 1'
+
 3. [Unity3D] Check that the MotiveDirect script settings match those in 'Data Streaming' in Motive.
+
 4. [Motive] Check that 'Broadcast Frame Data' is enabled in 'Data Streaming'.
