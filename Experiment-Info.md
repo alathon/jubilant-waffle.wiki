@@ -1,3 +1,17 @@
+# Experiment setup
+To run an experiment, you will need:
+
+1. Some amount of images, somewhere under the Data/ folder (by default).
+
+2. A .cat catalog file, which is a file that simply consists of a comment on the very first line, followed by the relative path to an image on every line after. See Catalogs/test.cat as an example. You can create as many catalogs as you want, they represent what they seem to - a collection of images.
+
+3. An .exp file. This file specifies 3 things: The type of movement to be defaulted to, the type of camera view to be defaulted to, and the catalog file that belongs to the experiment. See Experiments/test.exp as an example.
+
+## .exp file format
+movement = mouse | rigidbody
+camera = wide | topdown
+catalog = Path to catalog file. Relative to Data/ folder, e.g. Catalogs/test.cat
+
 # To build into an EXE
 1. Open Unity3D project.
 2. Select Build Settings
