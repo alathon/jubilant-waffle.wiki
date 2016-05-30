@@ -26,6 +26,11 @@
 * _Right click_ : Create the next item in line, in the center. Also opens detail view for it.
 * _Left click during detail view_ : Exit detail view.
 
+# Logging
+The experiment will log all events to a log called Logs/current.log by default. Note that this log is saved periodically, and should always get flushed/saved if you exit the application.
+
+**WARNING** **WARNING** Logs/current.log is **recreated** when you run the experiment again. Use the 'S' key to save log states, or copy/back up Logs/current.log after you close the application. **WARNING** **WARNING**
+
 # OptiTrack integration
 OptiTrack rigidbodies can be tracked via a Unity3D script called MotiveDirect. It requires Motive to be running and broadcasting via a specific port and IP. The MotiveDirect script is attached to the 'OptiTrack' object in the scene graph, and the settings there must exactly match those in Motive's 'Data Streaming' window. To receive data from OptiTrack, Motive must be running, but it does not have to be on the same machine as the experiment/Unity3D.
 
